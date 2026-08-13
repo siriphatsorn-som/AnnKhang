@@ -7,7 +7,7 @@ AnnKhang is a mobile application designed to help users manage personal book col
 The application allows users to organize books, monitor reading activity, record reading sessions, and manage personalized reading goals through a clean and user-friendly mobile interface.
 
 <p align="center">
-  <img src="../assets/demo_AnnKhang.gif" width="300">
+  <img src="./assets/demo_AnnKhang.gif" width="300">
 </p>
 
 ## Key Features
